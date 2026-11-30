@@ -1,0 +1,6 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+J1,JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal,1,I2C 1,
+J2,JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal,1,I2C 2,
+J3,IDC-Header_2x05_P2.54mm_Vertical,1,I2C 3,
+J4,IDC-Header_2x05_P2.54mm_Vertical,1,I2C 4,
+J5,IDC-Header_2x05_P2.54mm_Vertical,1,I2C 5,
